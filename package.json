@@ -1,0 +1,7 @@
+{
+  "name": "copy-link-rich",
+  "version": "1.0.0",
+  "devDependencies": {
+    "chrome-types": "^0.1.468"
+  }
+}

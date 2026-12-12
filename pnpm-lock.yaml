@@ -1,0 +1,22 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      chrome-types:
+        specifier: ^0.1.468
+        version: 0.1.468
+
+packages:
+
+  chrome-types@0.1.468:
+    resolution: {integrity: sha512-kTyXPoXznoP9lJBPgwJ4FhvQC3v9LPRV4L/DpaNmthIuaJhhrU8RYgHNocadnG1gAMIELj+I/IXJ9X6ZWuUlCQ==}
+
+snapshots:
+
+  chrome-types@0.1.468: {}

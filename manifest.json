@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Link (rich)",
+  "version": "1.0",
+  "description": "A simple extension for copying link as rich text",
+  "icons": {
+    "48": "icon_48px.png",
+    "128": "icon_128px.png"
+  },
+  "permissions": ["contextMenus", "clipboardWrite", "tabs", "offscreen"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
